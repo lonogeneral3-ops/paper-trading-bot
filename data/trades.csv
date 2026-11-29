@@ -13,3 +13,4 @@ id,time,symbol,label,group,side,price,qty,fee,notional,pnl,strategy,reason
 12,2026-11-28T21:00:00+01:00,LINKUSDT,LINK,crypto,BUY,9.019,110.87703736556159,0.0,1000.0,,rsi,RSI sous le seuil bas : actif très survendu
 13,2026-11-29T10:00:00+01:00,ADAUSDT,ADA,crypto,BUY,0.14193,7845.165487917604,0.0,1113.4643377001455,,rsi,RSI sous le seuil bas : actif très survendu
 14,2026-11-29T10:00:00+01:00,XRPUSDT,XRP,crypto,BUY,0.9207,1086.1301183881828,0.0,1000.0,,rsi,RSI sous le seuil bas : actif très survendu
+15,2026-11-29T12:00:00+01:00,BNBUSDT,BNB,crypto,BUY,542.26,1.844133810349279,0.0,1000.0,,rsi,RSI sous le seuil bas : actif très survendu
