@@ -4826,7 +4826,7 @@
   ],
   "data_source": "Binance.US + Yahoo Finance",
   "data_errors": {},
-  "last_run_at": "2026-11-29T15:07:03+01:00",
+  "last_run_at": "2026-11-29T15:55:55+01:00",
   "last_prices": {
     "BTCUSDT": 59677.96,
     "ETHUSDT": 1654.03,
@@ -4849,8 +4849,8 @@
     "TTE": 78.4800033569336
   },
   "summary": {
-    "time": "2026-11-29T15:06:54+01:00",
-    "time_ms": 1795961214828,
+    "time": "2026-11-29T15:55:46+01:00",
+    "time_ms": 1795964146203,
     "equity": 19347.014943031063,
     "buy_and_hold_equity": 19026.809189987987,
     "capital": 19000.0,
