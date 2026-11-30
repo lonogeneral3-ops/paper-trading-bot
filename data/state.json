@@ -11,8 +11,8 @@
       "entry_time": "2026-11-27T16:00:00+01:00",
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796065200000,
-      "last_price": 58103.75,
+      "last_open_ms": 1796068800000,
+      "last_price": 58321.72,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "BTC",
@@ -21,7 +21,7 @@
       "currency": "USD",
       "source_symbol": "BTCUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 1000.0
     },
     "ETHUSDT": {
@@ -31,8 +31,8 @@
       "entry_time": "2026-11-27T16:00:00+01:00",
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796065200000,
-      "last_price": 1622.96,
+      "last_open_ms": 1796068800000,
+      "last_price": 1630.8,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "ETH",
@@ -41,7 +41,7 @@
       "currency": "USD",
       "source_symbol": "ETHUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 1000.0
     },
     "SOLUSDT": {
@@ -51,8 +51,8 @@
       "entry_time": null,
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796065200000,
-      "last_price": 70.34,
+      "last_open_ms": 1796068800000,
+      "last_price": 70.72,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "SOL",
@@ -61,7 +61,7 @@
       "currency": "USD",
       "source_symbol": "SOLUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00"
+      "last_close_time": "2026-11-30T22:00:00+01:00"
     },
     "BNBUSDT": {
       "cash": 0.0,
@@ -70,8 +70,8 @@
       "entry_time": "2026-11-29T12:00:00+01:00",
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796065200000,
-      "last_price": 546.24,
+      "last_open_ms": 1796068800000,
+      "last_price": 548.05,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "BNB",
@@ -80,7 +80,7 @@
       "currency": "USD",
       "source_symbol": "BNBUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 1000.0
     },
     "XRPUSDT": {
@@ -90,8 +90,8 @@
       "entry_time": "2026-11-29T10:00:00+01:00",
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796065200000,
-      "last_price": 0.9242,
+      "last_open_ms": 1796068800000,
+      "last_price": 0.927,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "XRP",
@@ -100,7 +100,7 @@
       "currency": "USD",
       "source_symbol": "XRPUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 1000.0
     },
     "ADAUSDT": {
@@ -110,8 +110,8 @@
       "entry_time": "2026-11-29T10:00:00+01:00",
       "entry_fee": 0.0,
       "realized_pnl": 113.4643377001455,
-      "last_open_ms": 1796065200000,
-      "last_price": 0.14249,
+      "last_open_ms": 1796068800000,
+      "last_price": 0.14346,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "ADA",
@@ -120,7 +120,7 @@
       "currency": "USD",
       "source_symbol": "ADAUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 1113.4643377001455
     },
     "DOGEUSDT": {
@@ -130,8 +130,8 @@
       "entry_time": null,
       "entry_fee": 0.0,
       "realized_pnl": 97.33509733509754,
-      "last_open_ms": 1796065200000,
-      "last_price": 0.05745,
+      "last_open_ms": 1796068800000,
+      "last_price": 0.05796,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "DOGE",
@@ -140,7 +140,7 @@
       "currency": "USD",
       "source_symbol": "DOGEUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 0.0
     },
     "AVAXUSDT": {
@@ -150,8 +150,8 @@
       "entry_time": "2026-11-24T21:00:00+01:00",
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796065200000,
-      "last_price": 6.396,
+      "last_open_ms": 1796068800000,
+      "last_price": 6.367,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "AVAX",
@@ -160,7 +160,7 @@
       "currency": "USD",
       "source_symbol": "AVAXUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 1000.0
     },
     "LINKUSDT": {
@@ -170,8 +170,8 @@
       "entry_time": "2026-11-28T21:00:00+01:00",
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796065200000,
-      "last_price": 9.0,
+      "last_open_ms": 1796068800000,
+      "last_price": 9.087,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "LINK",
@@ -180,7 +180,7 @@
       "currency": "USD",
       "source_symbol": "LINKUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 1000.0
     },
     "DOTUSDT": {
@@ -190,7 +190,7 @@
       "entry_time": "2026-11-27T16:00:00+01:00",
       "entry_fee": 0.0,
       "realized_pnl": 64.91499227202462,
-      "last_open_ms": 1796065200000,
+      "last_open_ms": 1796068800000,
       "last_price": 0.639,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
@@ -200,7 +200,7 @@
       "currency": "USD",
       "source_symbol": "DOTUSDT",
       "active": true,
-      "last_close_time": "2026-11-30T21:00:00+01:00",
+      "last_close_time": "2026-11-30T22:00:00+01:00",
       "cost_basis": 1064.9149922720246
     },
     "SPX": {
@@ -210,8 +210,8 @@
       "entry_time": null,
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796067000000,
-      "last_price": 7350.02978515625,
+      "last_open_ms": 1796070600000,
+      "last_price": 7338.35009765625,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "S&P 500",
@@ -220,7 +220,7 @@
       "currency": "USD",
       "source_symbol": "^GSPC",
       "active": true,
-      "last_close_time": "2026-11-30T21:30:00+01:00"
+      "last_close_time": "2026-11-30T22:00:00+01:00"
     },
     "NDX": {
       "cash": 1000.0,
@@ -229,8 +229,8 @@
       "entry_time": null,
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796067000000,
-      "last_price": 27057.169921875,
+      "last_open_ms": 1796070600000,
+      "last_price": 27052.224609375,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "Nasdaq 100",
@@ -239,7 +239,7 @@
       "currency": "USD",
       "source_symbol": "^NDX",
       "active": true,
-      "last_close_time": "2026-11-30T21:30:00+01:00"
+      "last_close_time": "2026-11-30T22:00:00+01:00"
     },
     "CAC40": {
       "cash": 1000.0,
@@ -267,8 +267,8 @@
       "entry_time": null,
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796067000000,
-      "last_price": 356.0899963378906,
+      "last_open_ms": 1796070600000,
+      "last_price": 352.3858947753906,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "Apple",
@@ -277,7 +277,7 @@
       "currency": "USD",
       "source_symbol": "AAPL",
       "active": true,
-      "last_close_time": "2026-11-30T21:30:00+01:00"
+      "last_close_time": "2026-11-30T22:00:00+01:00"
     },
     "NVDA": {
       "cash": 1000.0,
@@ -286,8 +286,8 @@
       "entry_time": null,
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796067000000,
-      "last_price": 150.10499572753906,
+      "last_open_ms": 1796070600000,
+      "last_price": 152.3699951171875,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "Nvidia",
@@ -296,7 +296,7 @@
       "currency": "USD",
       "source_symbol": "NVDA",
       "active": true,
-      "last_close_time": "2026-11-30T21:30:00+01:00"
+      "last_close_time": "2026-11-30T22:00:00+01:00"
     },
     "MSFT": {
       "cash": 1000.0,
@@ -305,8 +305,8 @@
       "entry_time": null,
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796067000000,
-      "last_price": 488.2200012207031,
+      "last_open_ms": 1796070600000,
+      "last_price": 486.1099853515625,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "Microsoft",
@@ -315,7 +315,7 @@
       "currency": "USD",
       "source_symbol": "MSFT",
       "active": true,
-      "last_close_time": "2026-11-30T21:30:00+01:00"
+      "last_close_time": "2026-11-30T22:00:00+01:00"
     },
     "TSLA": {
       "cash": 1000.0,
@@ -324,8 +324,8 @@
       "entry_time": null,
       "entry_fee": 0.0,
       "realized_pnl": 0.0,
-      "last_open_ms": 1796067000000,
-      "last_price": 413.4599914550781,
+      "last_open_ms": 1796070600000,
+      "last_price": 413.4649963378906,
       "envelope": 1000.0,
       "added_at": "2026-11-24T00:09:29+01:00",
       "label": "Tesla",
@@ -334,7 +334,7 @@
       "currency": "USD",
       "source_symbol": "TSLA",
       "active": true,
-      "last_close_time": "2026-11-30T21:30:00+01:00"
+      "last_close_time": "2026-11-30T22:00:00+01:00"
     },
     "LVMH": {
       "cash": 1000.0,
@@ -5576,6 +5576,32 @@
           "capital": 3000.0
         }
       }
+    },
+    {
+      "time": "2026-11-30T22:00:00+01:00",
+      "time_ms": 1796072400000,
+      "equity": 19250.625752215346,
+      "buy_and_hold_equity": 18944.183893040277,
+      "capital": 19000.0,
+      "realized_pnl": 275.71442730726767,
+      "unrealized_pnl": -25.088675091919797,
+      "groups": {
+        "crypto": {
+          "equity": 10222.977813117404,
+          "bh": 9742.499363691843,
+          "capital": 10000.0
+        },
+        "action": {
+          "equity": 6027.647939097943,
+          "bh": 6129.810332596465,
+          "capital": 6000.0
+        },
+        "indice": {
+          "equity": 3000.0,
+          "bh": 3071.874196751971,
+          "capital": 3000.0
+        }
+      }
     }
   ],
   "buy_and_hold": {
@@ -5762,55 +5788,55 @@
   ],
   "data_source": "Binance.US + Yahoo Finance",
   "data_errors": {},
-  "last_run_at": "2026-11-30T21:55:07+01:00",
+  "last_run_at": "2026-11-30T22:59:18+01:00",
   "last_prices": {
-    "BTCUSDT": 58103.75,
-    "ETHUSDT": 1622.96,
-    "SOLUSDT": 70.34,
-    "BNBUSDT": 546.24,
-    "XRPUSDT": 0.9242,
-    "ADAUSDT": 0.14249,
-    "DOGEUSDT": 0.05745,
-    "AVAXUSDT": 6.396,
-    "LINKUSDT": 9.0,
+    "BTCUSDT": 58321.72,
+    "ETHUSDT": 1630.8,
+    "SOLUSDT": 70.72,
+    "BNBUSDT": 548.05,
+    "XRPUSDT": 0.927,
+    "ADAUSDT": 0.14346,
+    "DOGEUSDT": 0.05796,
+    "AVAXUSDT": 6.367,
+    "LINKUSDT": 9.087,
     "DOTUSDT": 0.639,
-    "SPX": 7350.02978515625,
-    "NDX": 27057.169921875,
+    "SPX": 7338.35009765625,
+    "NDX": 27052.224609375,
     "CAC40": 8156.10009765625,
-    "AAPL": 356.0899963378906,
-    "NVDA": 150.10499572753906,
-    "MSFT": 488.2200012207031,
-    "TSLA": 413.4599914550781,
+    "AAPL": 352.3858947753906,
+    "NVDA": 152.3699951171875,
+    "MSFT": 486.1099853515625,
+    "TSLA": 413.4649963378906,
     "LVMH": 396.45001220703125,
     "TTE": 79.16999816894531
   },
   "summary": {
-    "time": "2026-11-30T21:54:57+01:00",
-    "time_ms": 1796072097418,
-    "equity": 19222.996488342626,
-    "buy_and_hold_equity": 18905.325260210957,
+    "time": "2026-11-30T22:59:09+01:00",
+    "time_ms": 1796075949461,
+    "equity": 19250.625752215346,
+    "buy_and_hold_equity": 18944.183893040277,
     "capital": 19000.0,
     "realized_pnl": 275.71442730726767,
-    "unrealized_pnl": -52.71793896464181,
+    "unrealized_pnl": -25.088675091919797,
     "groups": {
       "crypto": {
-        "equity": 10195.348549244682,
-        "bh": 9701.88381673029,
+        "equity": 10222.977813117404,
+        "bh": 9742.499363691843,
         "capital": 10000.0
       },
       "action": {
         "equity": 6027.647939097943,
-        "bh": 6129.747449210478,
+        "bh": 6129.810332596465,
         "capital": 6000.0
       },
       "indice": {
         "equity": 3000.0,
-        "bh": 3073.6939942701893,
+        "bh": 3071.874196751971,
         "capital": 3000.0
       }
     }
   },
   "initial_capital": 19000.0,
   "strategy": "RSI (survente / surachat) (periode=14, bas=30, haut=70) · bougies 1h",
-  "last_processed_candle_close_paris": "2026-11-30T21:30:00+01:00"
+  "last_processed_candle_close_paris": "2026-11-30T22:00:00+01:00"
 }
